@@ -1,4 +1,4 @@
-**3.1 FUNCTIONS:**
+### **3.1 FUNCTIONS:**
 |SI NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|-----------------------------------|
 |1|Use soft material for cleaning|Dry cleaning|
@@ -10,3 +10,51 @@
 |7||It should have vaccum cleaning|
 |8||It should indicate when there is dirt on the panel|
 |9||Switch for on and off|
+
+
+
+### **3.2 FUNCTIONAL TREE**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### ******3.3 FUNCTIONAL CLUSTERING******
+
+
+
+### **3.4 MARPHOLOGICAL CHART**
+|SI NO.|SUBFUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
+|------|------------|-------|-------|-------|-------|
+|1|Cleaning material|||||
+|2|Movement|||||
+|3|Motor|||||
+|4|Indicators|||||
+|5|Apps for controlling|||||
+|6|Linkage|||||
+|7|Control|||||
