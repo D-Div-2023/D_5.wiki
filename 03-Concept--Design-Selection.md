@@ -1,4 +1,4 @@
-**FUNCTIONS:**
+**3.1 FUNCTIONS:**
 |SI NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|-----------------------------------|
 |1|Use soft material for cleaning|Dry cleaning|
