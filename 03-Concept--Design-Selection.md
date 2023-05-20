@@ -48,7 +48,19 @@
 
 
 
-### **3.4 MARPHOLOGICAL CHART**
+
+
+
+### **3.4 SUB-SYSTEM IDENTIFIED**
+
+
+
+
+
+
+
+
+### **3.5 M0RPHOLOGICAL CHART**
 |SI NO.|SUBFUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |------|------------|-------|-------|-------|-------|
 |1|Cleaning material|||||
@@ -58,3 +70,19 @@
 |5|Apps for controlling|||||
 |6|Linkage|||||
 |7|Control|||||
+
+
+
+
+
+### **3.6 CONCEPT GENERATION**
+Concept-1
+
+
+Concept-2
+
+
+concept-3
+
+
+Concept-4
