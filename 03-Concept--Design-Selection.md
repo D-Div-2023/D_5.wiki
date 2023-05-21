@@ -54,7 +54,11 @@
 
 
 ### **3.4 SUB-SYSTEM IDENTIFIED**
-
+|SI NO.|System|
+|-----|------|
+|1|Cleaning|
+|2|Movement|
+|3|Indication|
 
 
 
