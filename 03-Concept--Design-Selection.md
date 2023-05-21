@@ -78,13 +78,13 @@
 
 
 ### **3.6 CONCEPT GENERATION**
-Concept-1
-Roller
+### Concept-1
+**Roller**
 ![WhatsApp Image 2023-05-21 at 22 30 17](https://github.com/D-Div-2023/D_5/assets/131358487/1f593f55-8c98-4c80-a216-6a9d65ddb61e)
-Concept-2
-Wiper
+### Concept-2
+**Wiper**
 ![WhatsApp Image 2023-05-21 at 22 29 05](https://github.com/D-Div-2023/D_5/assets/131358487/d0e7c3f3-e325-4f14-b7b5-2355489d4c82)
-concept-3
-4 Bar Mechanism
+### concept-3
+**4 Bar Mechanism**
 ![WhatsApp Image 2023-05-21 at 22 29 40](https://github.com/D-Div-2023/D_5/assets/131358487/d6e057d3-e492-4d8c-ae05-07f0b10e266c)
-Concept-4
+### Concept-4
