@@ -119,5 +119,5 @@ The mechanism involved is 4 bar meachanism.
 Darshan 02FE22BCS033
 
 
-Cleaning the panel with high pressure.
+Cleaning the panel  vaccum with .
 
