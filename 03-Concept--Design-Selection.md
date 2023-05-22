@@ -48,6 +48,8 @@
 
 ### ******3.3 FUNCTIONAL CLUSTERING******
 
+![1](https://github.com/D-Div-2023/D_5/assets/131740660/97cf7ae9-1267-4d61-80d6-e5b485b442ef)
+
 
 
 
@@ -78,6 +80,7 @@
 |7|Control|Aurdino|Wheel|DC motor controller|Battery|
 
 
+![Capture](https://github.com/D-Div-2023/D_5/assets/131740660/1706634c-ba73-47ff-8eab-536f28449307)
 
 
 
