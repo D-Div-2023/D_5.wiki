@@ -84,11 +84,37 @@
 ### **3.6 CONCEPT GENERATION**
 ### Concept-1
 **Roller**
+
+
+Soukhya Nayak 02FE22BCS148
+
+
+The mechanism involved in the roller is back and front motion of the roller.
 ![WhatsApp Image 2023-05-21 at 22 30 17](https://github.com/D-Div-2023/D_5/assets/131358487/1f593f55-8c98-4c80-a216-6a9d65ddb61e)
 ### Concept-2
 **Wiper**
+
+
+Revati Belgali
+
+
+The mechanism involved is up and down motion of the wiper.
 ![WhatsApp Image 2023-05-21 at 22 29 05](https://github.com/D-Div-2023/D_5/assets/131358487/d0e7c3f3-e325-4f14-b7b5-2355489d4c82)
 ### concept-3
-**4 Bar Mechanism**
+**Wiper**
+
+
+Gagan  02FE22EC028
+
+
+The mechanism involved is 4 bar meachanism.
 ![WhatsApp Image 2023-05-21 at 22 29 40](https://github.com/D-Div-2023/D_5/assets/131358487/d6e057d3-e492-4d8c-ae05-07f0b10e266c)
-### Concept-4
+### Concept-4-Darshan 02FE22BCS033
+**Air pressure**
+
+
+Darshan 02FE22BCS033
+
+
+Cleaning the panel with high pressure.
+
