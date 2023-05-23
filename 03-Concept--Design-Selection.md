@@ -1,15 +1,14 @@
 ### **3.1 FUNCTIONS:**
 |SI NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|-----------------------------------|
-|1|Use soft material for cleaning|Dry cleaning|
-|2|It should be cost effective|Cleaning must be done within 3 minutes|
-|3|controlling the cleaner through remote|Indication when the machiene starts|
+|1||Dry cleaning|
+|2||Cleaning must be done within 3 minutes|
+|3|controlling the cleaner through remote|Indication when the machine starts|
 |4|Controlling movement of cleaner|Indicating once the cleaning is done|
 |5|Indicationg on and off|Rinse the panel with high pressure cleaning|
 |6|Indicating when the cleaning is done|Cleaner should remove all the dirt from the panel|
-|7||It should have vaccum cleaning|
-|8||It should indicate when there is dirt on the panel|
-|9||Switch for on and off|
+|7||It should indicate when there is dirt on the panel|
+|8||Switch for on and off|
 
 
 
@@ -58,9 +57,9 @@
 ### **3.4 SUB-SYSTEM IDENTIFIED**
 |SI NO.|System|
 |-----|------|
-|1|Cleaning|
-|2|Movement|
-|3|Indication|
+|1||
+|2||
+|3||
 
 
 
@@ -76,8 +75,7 @@
 |3|Motor|Dc motor|Servo motor|Gear motor||
 |4|Indicators|Buzzer|Light|LED Display||
 |5|Apps for controlling|Bluetooth|Wifi|||
-|6|Linkage|through and fro|4 bar mechanism|||
-|7|Control|Aurdino|Wheel|DC motor controller|Battery|
+|6|Control|Aurdino|Wheel|DC motor controller|Battery|
 
 
 ![Capture](https://github.com/D-Div-2023/D_5/assets/131740660/1706634c-ba73-47ff-8eab-536f28449307)
