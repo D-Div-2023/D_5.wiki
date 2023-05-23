@@ -74,8 +74,7 @@
 |2|Movement|Horizontal|Vertical|Circular||
 |3|Motor|Dc motor|Servo motor|Gear motor||
 |4|Indicators|Buzzer|Light|LED Display||
-|5|Apps for controlling|Bluetooth|Wifi|||
-|6|Control|Aurdino|Wheel|DC motor controller|Battery|
+|5|Controller|Aurdino|bluetooth|wifi|infrared|
 
 
 ![Capture](https://github.com/D-Div-2023/D_5/assets/131740660/1706634c-ba73-47ff-8eab-536f28449307)
