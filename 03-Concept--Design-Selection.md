@@ -70,7 +70,7 @@
 ### **3.5 M0RPHOLOGICAL CHART**
 |SI NO.|SUBFUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |------|------------|-------|-------|-------|-------|
-|1|Cleaning material|Roller|Wiper|Sponge|Vaccum cleaner|
+|1|Cleaning material|Roller|Wiper|Sponge|
 |2|Movement|Horizontal|Vertical|Circular||
 |3|Motor|Dc motor|Servo motor|Gear motor||
 |4|Indicators|Buzzer|Light|LED Display||
