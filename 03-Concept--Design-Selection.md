@@ -75,7 +75,7 @@
 |3|Motor|Dc motor|Servo motor|Gear motor||
 |4|Indicators|Buzzer|Light|LED Display||
 |5|Controller|Aurdino|bluetooth|wifi|infrared|
-
+|6|Switch|Push|Tactile|Toggle|Slide|
 
 ![Capture](https://github.com/D-Div-2023/D_5/assets/131740660/1706634c-ba73-47ff-8eab-536f28449307)
 
