@@ -57,9 +57,9 @@
 ### **3.4 SUB-SYSTEM IDENTIFIED**
 |SI NO.|System|
 |-----|------|
-|1||
-|2||
-|3||
+|1|Cleaning unit|
+|2|Moveing unit|
+|3|Indication Unit|
 
 
 
