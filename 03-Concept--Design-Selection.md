@@ -68,7 +68,7 @@
 
 
 ### **3.5 M0RPHOLOGICAL CHART**
-|SI NO.|SUBFUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
+|SI NO.|FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |------|------------|-------|-------|-------|-------|
 |1|Cleaning material|Roller|Wiper|Sponge|
 |2|Movement|Horizontal|Vertical|Circular||
@@ -95,7 +95,7 @@ The mechanism involved in the roller is back and front motion of the roller.
 **Wiper**
 
 
-Revati Belgali
+Revati Belagali 02FE22BCS082
 
 
 The mechanism involved is up and down motion of the wiper.
