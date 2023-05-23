@@ -109,5 +109,10 @@ Gagan  02FE22EC028
 
 The mechanism involved is 4 bar meachanism.
 ![WhatsApp Image 2023-05-21 at 22 29 40](https://github.com/D-Div-2023/D_5/assets/131358487/d6e057d3-e492-4d8c-ae05-07f0b10e266c)
+### concept-4
+**Robot**
+
+ Darshan 02FEE22BCS033
+![image](https://github.com/D-Div-2023/D_5/assets/118752087/e25603ff-2c53-407f-ac13-a29f97cad6f8)
 
 
