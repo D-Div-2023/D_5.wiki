@@ -112,12 +112,5 @@ Gagan  02FE22EC028
 
 The mechanism involved is 4 bar meachanism.
 ![WhatsApp Image 2023-05-21 at 22 29 40](https://github.com/D-Div-2023/D_5/assets/131358487/d6e057d3-e492-4d8c-ae05-07f0b10e266c)
-### Concept-4-Darshan 02FE22BCS033
-**vaccum**
 
-
-Darshan 02FE22BCS033
-
-
-Cleaning the panel  vaccum with .
 
