@@ -2,7 +2,7 @@
 |SI NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|-----------------------------------|
 |1|Use soft material for cleaning|Dry cleaning|
-|2|It should be cost effective|Cleaning must be done within 5 minutes|
+|2|It should be cost effective|Cleaning must be done within 3 minutes|
 |3|controlling the cleaner through remote|Indication when the machiene starts|
 |4|Controlling movement of cleaner|Indicating once the cleaning is done|
 |5|Indicationg on and off|Rinse the panel with high pressure cleaning|
