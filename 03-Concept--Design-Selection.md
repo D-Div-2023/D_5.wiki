@@ -1,14 +1,13 @@
 ### **3.1 FUNCTIONS:**
-|SI NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
-|------|-------------------------------|-----------------------------------|
-|1||Dry cleaning|
-|2||Cleaning must be done within 3 minutes|
-|3|controlling the cleaner through remote|Indication when the machine starts|
-|4|Controlling movement of cleaner|Indicating once the cleaning is done|
-|5|Indicationg on and off|Rinse the panel with high pressure cleaning|
-|6|Indicating when the cleaning is done|Cleaner should remove all the dirt from the panel|
-|7||It should indicate when there is dirt on the panel|
-|8||Switch for on and off|
+|SI NO.|FUNCTIONS|
+|------|---------|
+|1|controlling the cleaner through remote|
+|2|Indication when the machine starts|
+|3|Controlling movement of cleaner|
+|4|Indicating once the cleaning is done|
+|5|Indication on and off|
+|6|Indication when there is dirt on the panel|
+|7|Switch for on and off|
 
 
 
