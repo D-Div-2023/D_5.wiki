@@ -62,20 +62,6 @@
 
 
 
-
-
-
-
-### **3.5 M0RPHOLOGICAL CHART**
-|SI NO.|FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
-|------|------------|-------|-------|-------|-------|
-|1|Cleaning material|Roller|Wiper|Sponge|
-|2|Movement|Horizontal|Vertical|Circular||
-|3|Motor|Dc motor|Servo motor|Gear motor||
-|4|Indicators|Buzzer|Light|LED Display||
-|5|Controller|Aurdino|bluetooth|wifi|infrared|
-|6|Switch|Push|Tactile|Toggle|Slide|
-
 |Sl no|Subfunction|Means 1|Means 2|Means 3|Means 4|
 |-----|-----------|-------|-------|-------|-------|
 |1|Indication|<img src="https://github.com/D-Div-2023/D_5/assets/131188546/c628b175-4803-47c8-b0dd-b3b9d073315d? raw=true" width="200">|<img src="https://github.com/D-Div-2023/D_5/assets/131188546/49375d8e-cba8-4cc1-8a2d-c72c86b0a2a5? raw=true" width="200">|<img src="https://github.com/D-Div-2023/D_5/assets/131188546/0936a465-65ff-46b7-809e-5b17fb0c5509? raw=true" width="150">||
