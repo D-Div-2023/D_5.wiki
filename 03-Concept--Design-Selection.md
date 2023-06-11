@@ -1,7 +1,7 @@
 ### **3.1 FUNCTIONS:**
 |SI NO.|FUNCTIONS|
 |------|---------|
-|1|controlling the cleaner through remote|
+|1|Controlling the cleaner through remote|
 |2|Indication when the machine starts|
 |3|Controlling movement of cleaner|
 |4|Indicating once the cleaning is done|
