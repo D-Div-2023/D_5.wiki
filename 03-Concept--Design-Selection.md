@@ -46,8 +46,15 @@
 
 
 ### ******3.3 FUNCTIONAL CLUSTERING******
+   
+![cluster](https://github.com/D-Div-2023/D_5/assets/131188546/eeef2287-3501-4a5a-aa2d-d35a70e4982e)
 
-![1](https://github.com/D-Div-2023/D_5/assets/131740660/97cf7ae9-1267-4d61-80d6-e5b485b442ef)
+
+  
+ 
+
+ 
+
 
 
 
@@ -58,8 +65,9 @@
 |SI NO.|System|
 |-----|------|
 |1|Cleaning unit|
-|2|Moveing unit|
+|2|Moving unit|
 |3|Indication Unit|
+|4|Controlling Unit|
 
 
 
