@@ -12,7 +12,8 @@
 
 
 ### **3.2 FUNCTIONAL TREE**
-<img src="https://github.com/D-Div-2023/D_5/assets/131188546/e90befe2-ec73-470e-9127-f4bb7ab499b4?raw=true" width="500">
+![image](https://github.com/D-Div-2023/D_5/assets/131358487/7e3a14a0-f7ff-4120-b13f-c8262aa28a0a)
+
 
 
 
