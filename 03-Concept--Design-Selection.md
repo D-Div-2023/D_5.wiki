@@ -90,26 +90,27 @@
 Soukhya Nayak 02FE22BCS148
 
 
-The mechanism involved in the roller is back and front motion of the roller.
+The mechanism involved in the roller is Rack and pinion.
 ![WhatsApp Image 2023-05-21 at 22 30 17](https://github.com/D-Div-2023/D_5/assets/131358487/1f593f55-8c98-4c80-a216-6a9d65ddb61e)
 ### Concept-2
 **Wiper**
 
 
-Revati Belagali 02FE22BCS082
+Gagan Muddebihal 02FE22BEC028
 
 
-The mechanism involved is up and down motion of the wiper.
+The mechanism involved is rack and pinion .
 ![WhatsApp Image 2023-05-21 at 22 29 05](https://github.com/D-Div-2023/D_5/assets/131358487/d0e7c3f3-e325-4f14-b7b5-2355489d4c82)
 ### concept-3
 **Wiper**
 
 
-Gagan  02FE22EC028
+Revati Belagali  02FE22BCS082
 
 
 The mechanism involved is 4 bar meachanism.
-![WhatsApp Image 2023-05-21 at 22 29 40](https://github.com/D-Div-2023/D_5/assets/131358487/d6e057d3-e492-4d8c-ae05-07f0b10e266c)
+![WhatsApp Image 2023-07-16 at 15 39 51](https://github.com/D-Div-2023/D_5/assets/131188546/2a550556-3142-4e1a-a9f9-c835b21ff827)
+
 ### concept-4
 **Robot**
 
